@@ -19,36 +19,18 @@ To get started with this project, follow these steps:
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/yourusername/monitoring-project.git
+   git clone https://github.com/Kaelp7/Skripsi.git
    ```
 
 2. **Navigate to the project directory**:
 
    ```bash
-   cd monitoring-project
+   cd Skripsi
    ```
-
-3. **Install dependencies**:
-
-   ```bash
-   npm install
-   ```
-
-4. **Run the development server**:
-
-   ```bash
-   npm run dev
-   ```
-
-   Your application should now be running at [http://localhost:5173](http://localhost:5173) (or another port if specified).
-
-## Usage
-
-You can start editing the code in the `src` directory. The development server will automatically reload your changes.
 
 ## Contributing
 
-We welcome contributions from the community! To contribute:
+To contribute:
 
 1. **Fork the repository**.
 2. **Create a new branch** for your feature or bug fix:
